@@ -58,7 +58,7 @@ To address this, (1) we propose ArchiMetricsNet, the first floor plan dataset th
 ```
 python FloorPlan_LLaMa_Sample.py --dataset ArchiMetricsNet --batch_size 32  --color_configuration 0 --model_path ckpts/exp/model10000.pt --num_samples 64
 ```
-## Train
+## Train 
 
 ```
 python FloorPlan_LLaMa_Train.py --dataset ArchiMetricsNet --batch_size 32  --color_configuration 0 
